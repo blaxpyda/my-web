@@ -1,0 +1,51 @@
+<div class="min-h-screen bg-gradient-to-br from-slate-900 via-red-900 to-slate-900 text-white flex items-center justify-center">
+  <div class="text-center max-w-2xl mx-auto px-6">
+    <!-- 404 Animation -->
+    <div class="mb-8">
+      <div class="text-8xl md:text-9xl font-bold bg-gradient-to-r from-red-400 via-pink-400 to-purple-400 bg-clip-text text-transparent animate-pulse">
+        404
+      </div>
+      <div class="flex justify-center mt-4">
+        <div class="w-20 h-1 bg-gradient-to-r from-red-500 to-purple-500 rounded-full"></div>
+      </div>
+    </div>
+
+    <!-- Error Message -->
+    <div class="mb-8">
+      <h1 class="text-3xl md:text-4xl font-bold mb-4 text-red-300">
+        Oops! Page Not Found
+      </h1>
+      <p class="text-lg text-gray-300 leading-relaxed">
+        The page you're looking for seems to have vanished into the digital void. 
+        Don't worry, even the best developers get lost sometimes!
+      </p>
+    </div>
+
+    <!-- Actions -->
+    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+      <a href="/" 
+         class="group px-8 py-4 bg-gradient-to-r from-red-600 to-pink-600 rounded-full text-white font-semibold text-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-red-500/25">
+        Go Home
+        <span class="ml-2 group-hover:translate-x-1 transition-transform duration-300">→</span>
+      </a>
+      <button onclick="history.back()" 
+              class="group px-8 py-4 border-2 border-red-400 rounded-full text-red-400 font-semibold text-lg transition-all duration-300 hover:bg-red-400 hover:text-white">
+        Go Back
+        <span class="ml-2 group-hover:-translate-x-1 transition-transform duration-300">←</span>
+      </button>
+    </div>
+
+    <!-- Fun Elements -->
+    <div class="mt-12 text-6xl animate-bounce">
+      🤖
+    </div>
+    <p class="mt-4 text-sm text-gray-400">
+      "I've searched everywhere, but this page is nowhere to be found!"
+    </p>
+
+    <!-- Background decoration -->
+    <div class="absolute top-20 left-10 w-20 h-20 bg-red-500/10 rounded-full animate-float"></div>
+    <div class="absolute bottom-20 right-10 w-16 h-16 bg-pink-500/10 rounded-full animate-float-delay"></div>
+    <div class="absolute top-1/2 right-1/4 w-12 h-12 bg-purple-500/10 rounded-full animate-pulse"></div>
+  </div>
+</div>
